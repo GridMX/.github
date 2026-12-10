@@ -1,7 +1,8 @@
 # CODEOWNERS — GridMX
 #
-# GitHub usa este archivo como valor por defecto para todos los repositorios de
-# la organización que no tengan su propio CODEOWNERS.
+# Este archivo solo aplica a este repositorio (GridMX/.github). GitHub no hereda
+# CODEOWNERS entre repositorios: cada repo de la organización necesita su propia
+# copia en la raíz, en `.github/` o en `docs/`. Úsalo como plantilla.
 #
 # Los tres cofundadores son owners por igual. No hay áreas asignadas todavía.
 #
