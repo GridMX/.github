@@ -46,7 +46,7 @@ equipo.
 Si presencias o sufres un comportamiento inaceptable, repórtalo de forma privada
 a los cofundadores:
 
-- **Carlos Olaya** — [@CharlyLP04](https://github.com/CharlyLP04)
+- **Carlos Olaya** — [@Charly-Dev04](https://github.com/Charly-Dev04)
 - **Enrique Julián** — [@EJ-Zaskier](https://github.com/EJ-Zaskier)
 - **Oscar** — [@depOscar1zero](https://github.com/depOscar1zero)
 - Correo: `conducta@gridmx.dev` _(sustituir por el correo oficial cuando exista)_

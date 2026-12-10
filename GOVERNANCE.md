@@ -14,7 +14,7 @@
 
 | Persona | GitHub | Rol |
 | --- | --- | --- |
-| Carlos Olaya | [@CharlyLP04](https://github.com/CharlyLP04) | Cofundador · Owner |
+| Carlos Olaya | [@Charly-Dev04](https://github.com/Charly-Dev04) | Cofundador · Owner |
 | Enrique Julián | [@EJ-Zaskier](https://github.com/EJ-Zaskier) | Cofundador · Owner |
 | Oscar | [@depOscar1zero](https://github.com/depOscar1zero) | Cofundador · Owner |
 

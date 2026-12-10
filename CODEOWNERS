@@ -9,17 +9,17 @@
 # Docs: https://docs.github.com/es/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
 # Todo requiere revisión de al menos uno de los cofundadores.
-*                                   @CharlyLP04 @EJ-Zaskier @depOscar1zero
+*                                   @Charly-Dev04 @EJ-Zaskier @depOscar1zero
 
 # Cambios sensibles: conviene que los revisen los tres.
-SECURITY.md                         @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/auth/**                          @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/security/**                      @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/migrations/**                    @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/*.sql                            @CharlyLP04 @EJ-Zaskier @depOscar1zero
+SECURITY.md                         @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/auth/**                          @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/security/**                      @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/migrations/**                    @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/*.sql                            @Charly-Dev04 @EJ-Zaskier @depOscar1zero
 
 # Infraestructura y CI/CD.
-**/Dockerfile                       @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/docker-compose*.yml              @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/.github/workflows/**             @CharlyLP04 @EJ-Zaskier @depOscar1zero
-**/infra/**                         @CharlyLP04 @EJ-Zaskier @depOscar1zero
+**/Dockerfile                       @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/docker-compose*.yml              @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/.github/workflows/**             @Charly-Dev04 @EJ-Zaskier @depOscar1zero
+**/infra/**                         @Charly-Dev04 @EJ-Zaskier @depOscar1zero

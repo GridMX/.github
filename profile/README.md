@@ -57,11 +57,11 @@ revisado, decisiones documentadas y foco en el usuario.
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/CharlyLP04">
-        <img src="https://github.com/CharlyLP04.png" width="96" alt="Carlos Olaya" /><br />
+      <a href="https://github.com/Charly-Dev04">
+        <img src="https://github.com/Charly-Dev04.png" width="96" alt="Carlos Olaya" /><br />
         <sub><b>Carlos Olaya</b></sub>
       </a><br />
-      <sub>@CharlyLP04 · Cofundador</sub>
+      <sub>@Charly-Dev04 · Cofundador</sub>
     </td>
     <td align="center">
       <a href="https://github.com/EJ-Zaskier">
