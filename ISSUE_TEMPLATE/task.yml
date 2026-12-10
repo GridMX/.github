@@ -1,0 +1,68 @@
+name: 🧩 Tarea interna
+description: "Trabajo de ingeniería: deuda técnica, infraestructura, documentación o investigación."
+title: "[Task]: "
+labels: ["type/task", "status/needs-triage"]
+assignees: []
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: ¿Por qué es necesaria esta tarea?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      description: Qué incluye y qué **no** incluye.
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Criterios de terminado
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Backend
+        - Frontend
+        - Móvil
+        - Escritorio
+        - Datos / IA
+        - Infraestructura / DevOps
+        - Documentación
+        - Producto
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Tamaño estimado
+      options:
+        - XS (< 2 h)
+        - S (medio día)
+        - M (1–2 días)
+        - L (3–5 días)
+        - XL (requiere dividirse)
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notas técnicas
+      description: Enlaces, riesgos, dependencias.
+    validations:
+      required: false

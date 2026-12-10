@@ -1,0 +1,89 @@
+name: 🐞 Reportar un bug
+description: Algo no funciona como se esperaba.
+title: "[Bug]: "
+labels: ["type/bug", "status/needs-triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. Antes de continuar, busca si el problema ya existe
+        en los issues abiertos.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumen
+      description: ¿Qué falla en una o dos frases?
+      placeholder: Al guardar una venta sin conexión, se registra dos veces al sincronizar.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      description: Sé lo más específico posible.
+      placeholder: |
+        1. Abrir la caja sin conexión
+        2. Registrar una venta
+        3. Reconectar
+        4. Ver el historial
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Resultado actual
+      description: Incluye logs o capturas si ayudan.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severidad
+      options:
+        - Bloqueante (no se puede usar)
+        - Alta (función principal afectada)
+        - Media (hay workaround)
+        - Baja (cosmético)
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno
+      description: SO, navegador, versión de Node/Flutter, dispositivo.
+      placeholder: Windows 11 · Chrome 140 · Node 24 · main@abc1234
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Capturas, videos, logs, enlaces, hipótesis.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmaciones
+      options:
+        - label: Busqué issues duplicados.
+          required: true
+        - label: Reproduje el problema en la última versión de `main`.
+          required: true
+        - label: No incluí secretos ni datos personales en este reporte.
+          required: true

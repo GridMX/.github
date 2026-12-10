@@ -1,0 +1,46 @@
+name: CI · Go
+
+on:
+  workflow_call:
+    inputs:
+      go-version:
+        description: Versión de Go
+        type: string
+        default: "1.23"
+      working-directory:
+        description: Directorio del proyecto
+        type: string
+        default: "."
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Vet · Pruebas · Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: ${{ inputs.go-version }}
+          cache-dependency-path: ${{ inputs.working-directory }}/go.sum
+
+      - name: Descargar dependencias
+        run: go mod download
+
+      - name: Verificar formato
+        run: test -z "$(gofmt -l .)"
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Pruebas
+        run: go test ./... -race -coverprofile=coverage.out
+
+      - name: Build
+        run: go build ./...

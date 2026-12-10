@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discusiones del repositorio
+    url: https://github.com/orgs/GridMX/discussions
+    about: Preguntas abiertas, ideas y conversaciones que no son un bug ni una tarea.
+  - name: 🔐 Reportar una vulnerabilidad
+    url: https://github.com/GridMX/.github/blob/main/SECURITY.md
+    about: No publiques problemas de seguridad en un issue. Sigue el proceso privado.
+  - name: 📚 Documentación de ingeniería
+    url: https://github.com/GridMX/engineering
+    about: Estándares, arquitectura, onboarding y guías del equipo.

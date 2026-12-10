@@ -1,0 +1,43 @@
+name: CI · Flutter
+
+on:
+  workflow_call:
+    inputs:
+      flutter-version:
+        description: Versión de Flutter
+        type: string
+        default: "stable"
+      working-directory:
+        description: Directorio del proyecto
+        type: string
+        default: "."
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Analyze · Test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ inputs.flutter-version }}
+          cache: true
+
+      - name: Dependencias
+        run: flutter pub get
+
+      - name: Formato
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Análisis estático
+        run: flutter analyze
+
+      - name: Pruebas
+        run: flutter test --coverage

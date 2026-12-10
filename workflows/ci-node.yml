@@ -1,0 +1,101 @@
+name: CI · Node
+
+on:
+  workflow_call:
+    inputs:
+      node-version:
+        description: Versión de Node.js
+        type: string
+        default: "24"
+      package-manager:
+        description: Gestor de paquetes (npm, pnpm, yarn, bun)
+        type: string
+        default: pnpm
+      working-directory:
+        description: Directorio del proyecto
+        type: string
+        default: "."
+      run-build:
+        description: Ejecutar build
+        type: boolean
+        default: true
+    secrets:
+      NPM_TOKEN:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: Lint · Tipos · Pruebas
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ inputs.working-directory }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar gestor de paquetes
+        run: |
+          if [ "${{ inputs.package-manager }}" = "pnpm" ]; then
+            corepack enable
+            corepack prepare pnpm@latest --activate
+          elif [ "${{ inputs.package-manager }}" = "yarn" ]; then
+            corepack enable
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version }}
+          cache: ${{ inputs.package-manager != 'bun' && inputs.package-manager || '' }}
+          cache-dependency-path: ${{ inputs.working-directory }}/**/*lock*
+
+      - name: Instalar dependencias
+        run: |
+          case "${{ inputs.package-manager }}" in
+            pnpm) pnpm install --frozen-lockfile ;;
+            yarn) yarn install --immutable ;;
+            bun)  bun install --frozen-lockfile ;;
+            *)    npm ci ;;
+          esac
+
+      - name: Lint
+        run: |
+          case "${{ inputs.package-manager }}" in
+            pnpm) pnpm run lint --if-present ;;
+            yarn) yarn lint --if-present ;;
+            bun)  bun run lint --if-present ;;
+            *)    npm run lint --if-present ;;
+          esac
+
+      - name: Verificación de tipos
+        run: |
+          case "${{ inputs.package-manager }}" in
+            pnpm) pnpm run typecheck --if-present ;;
+            yarn) yarn typecheck --if-present ;;
+            bun)  bun run typecheck --if-present ;;
+            *)    npm run typecheck --if-present ;;
+          esac
+
+      - name: Pruebas
+        run: |
+          case "${{ inputs.package-manager }}" in
+            pnpm) pnpm test --if-present ;;
+            yarn) yarn test --if-present ;;
+            bun)  bun test --if-present ;;
+            *)    npm test --if-present ;;
+          esac
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          CI: "true"
+
+      - name: Build
+        if: ${{ inputs.run-build }}
+        run: |
+          case "${{ inputs.package-manager }}" in
+            pnpm) pnpm run build --if-present ;;
+            yarn) yarn build --if-present ;;
+            bun)  bun run build --if-present ;;
+            *)    npm run build --if-present ;;
+          esac

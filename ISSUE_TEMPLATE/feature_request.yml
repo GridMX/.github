@@ -1,0 +1,81 @@
+name: ✨ Solicitar una funcionalidad
+description: Propón una mejora o una nueva capacidad.
+title: "[Feature]: "
+labels: ["type/feature", "status/needs-triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe el **problema** antes que la solución. Ayúdanos a entender a
+        quién beneficia y cómo mediremos el éxito.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o necesidad
+      description: ¿Qué dolor tiene el usuario hoy?
+      placeholder: Los clientes no pueden reprogramar una cita sin llamar.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solución propuesta
+      description: ¿Cómo imaginas que funcione?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Web
+        - API / Backend
+        - Móvil
+        - Escritorio
+        - Datos / IA
+        - Infraestructura / DevOps
+        - Documentación
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridad propuesta
+      options:
+        - Alta
+        - Media
+        - Baja
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación
+      description: ¿Cómo sabremos que está terminado?
+      placeholder: |
+        - [ ] El cliente puede elegir nueva fecha desde el correo de confirmación
+        - [ ] Se notifica al dueño del cambio
+        - [ ] Hay pruebas E2E del flujo
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Mockups, referencias, enlaces.
+    validations:
+      required: false
