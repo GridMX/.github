@@ -49,7 +49,7 @@ a los cofundadores:
 - **Carlos Olaya** — [@Charly-Dev04](https://github.com/Charly-Dev04)
 - **Enrique Julián** — [@EJ-Zaskier](https://github.com/EJ-Zaskier)
 - **Oscar** — [@depOscar1zero](https://github.com/depOscar1zero)
-- Correo: `conducta@gridmx.dev` _(sustituir por el correo oficial cuando exista)_
+<!-- Agregar aquí el correo oficial de conducta cuando GridMX tenga dominio propio. -->
 
 Todas las quejas serán revisadas y tratadas con confidencialidad. Los cofundadores
 que no cumplan o no apliquen este código de buena fe pueden enfrentar
