@@ -3,7 +3,7 @@
 ## Versiones soportadas
 
 Solo los repositorios y versiones desplegados activamente reciben parches de
-seguridad. Como la organización es privada y está en etapa temprana, aplicamos la
+seguridad. Como la organización está en etapa temprana, aplicamos la
 última versión de `main` en todos los entornos.
 
 | Versión | Soporte |
@@ -13,11 +13,10 @@ seguridad. Como la organización es privada y está en etapa temprana, aplicamos
 
 ## Reportar una vulnerabilidad
 
-**No abras un issue público.** Envía un reporte privado por cualquiera de estas vías:
+**No abras un issue público.** Envía un reporte privado con **GitHub Security
+Advisories** del repositorio afectado (`Security → Report a vulnerability`).
 
-1. **GitHub Security Advisories** del repositorio afectado
-   (`Security → Report a vulnerability`), o
-2. Correo a `security@gridmx.dev` _(sustituir por el correo oficial)_.
+<!-- Agregar aquí el correo oficial de seguridad cuando GridMX tenga dominio propio. -->
 
 Incluye, si es posible:
 

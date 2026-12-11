@@ -14,10 +14,10 @@ no tengan su propia versión.
 | `SECURITY.md` | Cómo reportar vulnerabilidades y política de soporte. |
 | `SUPPORT.md` | Dónde pedir ayuda y abrir cada tipo de solicitud. |
 | `GOVERNANCE.md` | Roles, equipos y toma de decisiones. |
-| `CODEOWNERS` | Revisores obligatorios (los tres cofundadores). |
+| `CODEOWNERS` | Revisores de **este** repositorio. GitHub no lo hereda: copia el archivo a cada repo nuevo. |
 | `ISSUE_TEMPLATE/` | Formularios de bug, feature y tarea. |
 | `pull_request_template.md` | Plantilla de descripción de PR. |
-| `workflows/` | Workflows **reutilizables** de CI (Node, Python, Go, Flutter, CodeQL). |
+| `.github/workflows/` | Workflows **reutilizables** de CI (Node, Python, Go, Flutter, CodeQL). |
 
 ## Cómo se usan los workflows reutilizables
 
